@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>For My Thangoo 💗</title>
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family: 'Poppins', sans-serif;
+}
+body{
+background: linear-gradient(to bottom, #000000, #1a0012);
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+overflow:hidden;
+color:white;
+padding:20px;
+}
+.container{
+background: rgba(255,255,255,0.06);
+backdrop-filter: blur(12px);
+border:1px solid rgba(255,105,180,0.2);
+padding:30px;
+border-radius:25px;
+max-width:500px;
+text-align:center;
+box-shadow:0 0 35px rgba(255,20,147,0.25);
+animation: fadeIn 1.5s ease;
+}
+h1{
+color:#ff69b4;
+font-size:2rem;
+margin-bottom:15px;
+}
+.message{
+font-size:1rem;
+line-height:1.8;
+color:#f5c2d9;
+margin-bottom:25px;
+}
+button{
+background: linear-gradient(45deg,#ff1493,#ff69b4);
+border:none;
+padding:14px 30px;
+border-radius:30px;
+font-size:1rem;
+color:white;
+cursor:pointer;
+transition:0.3s;
+box-shadow:0 0 15px rgba(255,105,180,0.5);
+}
+button:hover{
+transform:scale(1.08);
+}
+.popup{
+display:none;
+margin-top:20px;
+font-size:1.1rem;
+color:#ffb6c1;
+animation: fadeIn 1s ease;
+}
+.heart{
+position:absolute;
+color:pink;
+font-size:20px;
+animation: float 8s linear infinite;
+opacity:0.5;
+}
+@keyframes float{
+0%{
+transform:translateY(100vh);
+opacity:0;
+}
+50%{
+opacity:0.8;
+}
+100%{
+transform:translateY(-100px);
+opacity:0;
+}
+}
+@keyframes fadeIn{
+from{
+opacity:0;
+transform:translateY(20px);
+}
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+</style>
+</head>
+<body>
+<div class="container">
+<h1>To My Thangameyyy 💗</h1>
+<div class="message">
+Thangameyyy 💗 <br><br>
+Pleaseeee enaiyaa manichiruu 🫤🙃  
+Pleaseeeeeee... <br><br>
+En ego ellathayum vida nee dhaan enakku romba mukkiyam.  
+Neraiya time naa thappa pesiruken... aana unna hurt pannanum nu nenachadhe illa 🫤 <br><br>
+Neee ipo yepdi feel panirpa nu enakku theriyudhu... naa pesnadhu yedhayume yepovume mean panni pesnathu ilaa thangoo nejamaa
+Idha namba maata
+Naa oru kovathula
+Yedhedhoo vandhadhella solirtn🙃 <br><br>
+Pleaseeeee diii chellameyyyy...  
+Manichirennn un chella kunja 🫤🤌🏽 <br><br>
+Loveeeeeeeeeee yewwwwww sososososoosososososoososososososoosososo muchhhhh ❤️‍🔥❤️‍🩹❣️💞💓💗💘💝 <br><br>
+— From unoda chella kunjuu 🖤
+</div>
+<button onclick="forgiveMe()">
+Will you forgive me? 💗
+</button>
+<div class="popup" id="popup">
+Awwww 😭💗 Thank you thangoo...  
+Unoda chella kunju always loves yewww ❤️
+</div>
+</div>
+<script>
+function forgiveMe(){
+document.getElementById("popup").style.display = "block";
+}
+for(let i=0;i<20;i++){
+let heart=document.createElement("div");
+heart.classList.add("heart");
+heart.innerHTML="💗";
+heart.style.left=Math.random()*100+"vw";
+heart.style.animationDuration=(Math.random()*5+4)+"s";
+document.body.appendChild(heart);
+}
+</script>
+</body>
+</html>
